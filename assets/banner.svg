@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Cybersecurity Portfolio — Al-Baraa Ghurab, Cybersecurity Professional">
+  <title>Cybersecurity Portfolio — Al-Baraa Ghurab (Cybersecurity Professional)</title>
+  <desc>Modern terminal-inspired banner for Al-Baraa Ghurab's Cybersecurity Investigations and Case Studies repository.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a101a"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111d30"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="75%" stop-color="#4ade80" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emblem" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="65%" stop-color="#22c55e" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#1e293b" opacity="0.55"/>
+    </pattern>
+    <clipPath id="outer-clip">
+      <rect x="2" y="2" width="1196" height="316" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="316" rx="14" fill="url(#bg-grad)"/>
+
+  <g clip-path="url(#outer-clip)">
+    <rect x="2" y="46" width="1196" height="272" fill="url(#dot-grid)"/>
+    <ellipse cx="240" cy="180" rx="310" ry="150" fill="url(#glow-cyan)"/>
+    <circle cx="980" cy="182" r="155" fill="url(#glow-emblem)"/>
+
+    <rect x="2" y="2" width="1196" height="44" fill="#131e30"/>
+    <line x1="2" y1="46" x2="1198" y2="46" stroke="#233248" stroke-width="1"/>
+
+    <circle cx="28" cy="24" r="5" fill="#334155"/>
+    <circle cx="46" cy="24" r="5" fill="#475569"/>
+    <circle cx="64" cy="24" r="5" fill="#38bdf8" opacity="0.85"/>
+
+    <text x="84" y="29" font-family="ui-monospace, 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.5" fill="#8eaecb">sigmaBaraa@cybersecurity-portfolio: ~</text>
+
+    <rect x="938" y="11" width="230" height="26" rx="6" fill="#0b121e" stroke="#233248" stroke-width="1"/>
+    <circle cx="955" cy="24" r="3.5" fill="#4ade80"/>
+    <text x="968" y="28.5" font-family="ui-monospace, 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">[ case-studies · archive ]</text>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="316" rx="14" fill="none" stroke="#233248" stroke-width="1.5"/>
+
+  <g>
+    <text x="48" y="94" font-family="ui-monospace, 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18">
+      <tspan fill="#4ade80" font-weight="700">$</tspan>
+      <tspan fill="#8eaecb"> ls -la ./investigations</tspan>
+    </text>
+
+    <text x="48" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">Cybersecurity Portfolio</text>
+
+    <text x="48" y="188" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#38bdf8">Al-Baraa Ghurab · Cybersecurity Professional</text>
+
+    <line x1="48" y1="214" x2="730" y2="214" stroke="url(#accent-line)" stroke-width="1.5"/>
+
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
+      <rect x="48" y="238" width="128" height="38" rx="7" fill="#142033" stroke="#263852" stroke-width="1"/>
+      <circle cx="66" cy="257" r="3.5" fill="#4ade80"/>
+      <text x="80" y="262.5">SOC &amp; CTI</text>
+
+      <rect x="188" y="238" width="96" height="38" rx="7" fill="#142033" stroke="#263852" stroke-width="1"/>
+      <circle cx="206" cy="257" r="3.5" fill="#38bdf8"/>
+      <text x="220" y="262.5">DFIR</text>
+
+      <rect x="296" y="238" width="174" height="38" rx="7" fill="#142033" stroke="#263852" stroke-width="1"/>
+      <circle cx="314" cy="257" r="3.5" fill="#4ade80"/>
+      <text x="328" y="262.5">Malware Analysis</text>
+
+      <rect x="482" y="238" width="192" height="38" rx="7" fill="#142033" stroke="#263852" stroke-width="1"/>
+      <circle cx="500" cy="257" r="3.5" fill="#38bdf8"/>
+      <text x="514" y="262.5">Offensive Security</text>
+    </g>
+  </g>
+
+  <g transform="translate(980, 182)">
+    <circle cx="0" cy="0" r="102" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#233248" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="48" fill="none" stroke="#1e293b" stroke-width="1"/>
+    <line x1="-114" y1="0" x2="-82" y2="0" stroke="#233248" stroke-width="1"/>
+    <line x1="82" y1="0" x2="114" y2="0" stroke="#233248" stroke-width="1"/>
+    <line x1="0" y1="-114" x2="0" y2="-82" stroke="#233248" stroke-width="1"/>
+    <line x1="0" y1="82" x2="0" y2="114" stroke="#233248" stroke-width="1"/>
+    <line x1="-72" y1="-72" x2="-36" y2="-36" stroke="#263852" stroke-width="1.2"/>
+    <line x1="72" y1="-72" x2="36" y2="-36" stroke="#263852" stroke-width="1.2"/>
+    <line x1="-72" y1="72" x2="-36" y2="36" stroke="#263852" stroke-width="1.2"/>
+    <line x1="72" y1="72" x2="36" y2="36" stroke="#263852" stroke-width="1.2"/>
+    <circle cx="-72" cy="-72" r="3.5" fill="#38bdf8" opacity="0.85"/>
+    <circle cx="72" cy="-72" r="3.5" fill="#4ade80" opacity="0.85"/>
+    <circle cx="-72" cy="72" r="3.5" fill="#4ade80" opacity="0.85"/>
+    <circle cx="72" cy="72" r="3.5" fill="#38bdf8" opacity="0.85"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="#0c1626" stroke="#38bdf8" stroke-width="1.75"/>
+    <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="#0ea5e9" fill-opacity="0.08" stroke="#263852" stroke-width="1"/>
+    <circle cx="0" cy="0" r="5" fill="#4ade80"/>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#4ade80" stroke-width="1" opacity="0.45"/>
+  </g>
+</svg>
